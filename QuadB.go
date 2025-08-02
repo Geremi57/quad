@@ -31,15 +31,13 @@ func QuadB(x, y int) {
 		fmt.Println("/")
 		
 	}else {
-		fmt.Print()
+		fmt.Println()
 	}
 	}
-	
-
 	}
 }
 
 func main() {
 
-	QuadB(1,5)
+	QuadB(5,5)
 }
