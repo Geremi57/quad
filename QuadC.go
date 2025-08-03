@@ -1,4 +1,4 @@
-package main
+package piscine
 
 import "fmt"
 
@@ -13,7 +13,6 @@ func QuadC(x, y int) {
 	}else {
 		fmt.Println()
 	}
-	
 		for i:=0; i < y-2; i++ {
 			fmt.Print("B")
 		if x > 1 {
@@ -24,16 +23,13 @@ func QuadC(x, y int) {
 			{fmt.Println()}
 		}
 			if y > 1 {
-				fmt.Print("A")
+				fmt.Print("C")
 			if x > 1 {
 				for i:=0; i < x-2; i++{
 					fmt.Print("B")
 				}
-				fmt.Println("A")
+				fmt.Println("C")
 			}else{fmt.Println()}
 			}
 	}
-}
-func main() {
-	QuadC(1, 5)
 }
