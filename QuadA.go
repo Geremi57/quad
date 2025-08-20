@@ -31,9 +31,9 @@ fmt.Print("o")
 			fmt.Print("-")
 		}
 		fmt.Println("o")
-	}
-		}else {
+	}else {
 			fmt.Println()
 		}
+}
 }
 }
