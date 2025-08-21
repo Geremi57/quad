@@ -1,4 +1,4 @@
-module learn.zone01kisumu.ke:git/gwanga/quadchecker
+module piscine
 
 
 go 1.24.3
