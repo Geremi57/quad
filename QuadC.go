@@ -1,4 +1,4 @@
-package piscine
+package main
 
 import "fmt"
 
@@ -32,4 +32,8 @@ func QuadC(x, y int) {
 			}else{fmt.Println()}
 			}
 	}
+}
+
+func main() {
+	QuadC(1,1)
 }
