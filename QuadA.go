@@ -1,4 +1,4 @@
-package piscine
+package main
 
 import "fmt"
 
@@ -36,4 +36,8 @@ fmt.Print("o")
 		}
 }
 }
+}
+
+func main() {
+	QuadA(5, 3)
 }
