@@ -1,4 +1,4 @@
-package piscine
+package main
 
 import "fmt"
 
@@ -34,4 +34,8 @@ func QuadE(x, y int) {
 	
 	
 	}
+}
+
+func main(){
+	QuadE(4,1)
 }
